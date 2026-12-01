@@ -159,7 +159,7 @@ module.exports.login = async (request, response) => {
         const updateDate    = new Date(user.FECHA_ACTUALIZACION);
 
         let changePass = 0;
-        
+        /*
         if (!updateDate) {
             changePass = 1; 
                 
@@ -176,7 +176,7 @@ module.exports.login = async (request, response) => {
         } else {
             if (user.ID_USUARIO_EJECUTO != user.ID_USUARIO) changePass = 1; 
         };
-        
+        */
         const restricciones = result.restricciones;
         logger.info(`Login exitoso: ${JSON.stringify({
             ok: true,
